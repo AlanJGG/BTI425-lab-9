@@ -66,6 +66,12 @@ export default function Calculator() {
           >
             C
           </button>
+          <button
+            onClick={() => handleInput("E")}
+            style={{ ...btnStyle, color: "#185FA5" }}
+          >
+            E
+          </button>
           <button onClick={() => handleInput("/")} style={btnStyle}>
             /
           </button>
